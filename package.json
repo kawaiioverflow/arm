@@ -2,7 +2,7 @@
   "name": "@kawaiioverflow/arm",
   "version": "0.251.0",
   "generatorVersion": "0.16.1",
-  "generatedAt": "2026-11-25T21:15:25+09:00",
+  "generatedAt": "2026-12-03T10:35:37+09:00",
   "description": "A JSON-based database to relation mapping Anime ID's between MAL, Annict, AniList and Syobocal",
   "keywords": [
     "anime",
@@ -54,23 +54,23 @@
   },
   "packageManager": "pnpm@10.17.1",
   "statistics": {
-    "length": 37331,
+    "length": 37371,
     "services": [
       {
         "name": "MyAnimeList",
-        "length": 30813
+        "length": 30843
       },
       {
         "name": "AniList",
-        "length": 22715
+        "length": 22725
       },
       {
         "name": "Annict",
-        "length": 17877
+        "length": 17908
       },
       {
         "name": "Syoboi Calendar",
-        "length": 6802
+        "length": 6817
       }
     ]
   }
