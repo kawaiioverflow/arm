@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.252.0](https://github.com/kawaiioverflow/arm/compare/v0.251.0...v0.252.0) (2026-12-03)
+
+
+### Features
+
+* update database ([139de5e](https://github.com/kawaiioverflow/arm/commit/139de5e9e7acc38a009ff69541e1a458ef8510c8))
+
 ## [0.251.0](https://github.com/kawaiioverflow/arm/compare/v0.250.0...v0.251.0) (2026-11-25)
 
 
