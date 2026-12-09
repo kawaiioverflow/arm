@@ -54,14 +54,14 @@ type Anime = {
 
 <!-- start statistics -->
 
-The database has **37371** anime, it consists of data from several services.
+The database has **37487** anime, it consists of data from several services.
 
 | Service         | Anime       |
 | :-------------- | :---------- |
-| MyAnimeList     | 30843 anime |
-| AniList         | 22725 anime |
-| Annict          | 17908 anime |
-| Syoboi Calendar | 6817 anime  |
+| MyAnimeList     | 30904 anime |
+| AniList         | 22747 anime |
+| Annict          | 17982 anime |
+| Syoboi Calendar | 6831 anime  |
 
 <!-- end statistics -->
 
